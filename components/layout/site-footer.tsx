@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const productLinks = [
@@ -41,7 +42,22 @@ export function SiteFooter() {
     <footer className="mt-20 border-t border-border/60 bg-background/70">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1fr] lg:px-8">
         <div>
-          <p className="text-xl font-bold">MH Tools</p>
+          <Link href="/" className="inline-flex items-center gap-3" aria-label="MH Tools home">
+            <span className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-primary/20 bg-card/80 p-1.5 shadow-lg shadow-primary/10">
+              <Image
+                src="/logo.png"
+                alt=""
+                width={112}
+                height={112}
+                sizes="56px"
+                className="h-full w-full rounded-xl object-contain"
+              />
+            </span>
+            <span>
+              <span className="block text-xl font-bold">MH Tools</span>
+              <span className="block text-xs font-semibold uppercase tracking-[0.2em] text-primary">MH HORIZON</span>
+            </span>
+          </Link>
           <p className="mt-3 max-w-sm text-sm leading-6 text-muted-foreground">
             A premium library of fast everyday tools for students, creators, developers, writers,
             and normal users.

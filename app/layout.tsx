@@ -21,13 +21,26 @@ export const metadata: Metadata = {
       "Use fast text, developer, SEO, and fun tools without login. A MH HORIZON Product.",
     url: siteConfig.siteUrl,
     siteName: "MH Tools",
-    type: "website"
+    type: "website",
+    images: [
+      {
+        url: "/logo.png",
+        width: 1200,
+        height: 1200,
+        alt: "MH Tools logo"
+      }
+    ]
   },
   twitter: {
     card: "summary",
     title: "MH Tools - Fast Everyday Tools",
     description:
-      "A premium MH HORIZON library of fast, useful everyday tools for students, creators, developers, writers, and normal users."
+      "A premium MH HORIZON library of fast, useful everyday tools for students, creators, developers, writers, and normal users.",
+    images: ["/logo.png"]
+  },
+  icons: {
+    icon: "/logo.png",
+    apple: "/logo.png"
   },
   verification: siteConfig.gscVerification ? { google: siteConfig.gscVerification } : undefined,
   alternates: {
